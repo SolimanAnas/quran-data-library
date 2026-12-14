@@ -242,6 +242,10 @@ line-by-line/
 
 ![Line 6](line-by-line/1/6.png) ![Line 7](line-by-line/1/7.png)
 
+**Page 2, lines 6 and 7:**
+
+![Mushaf page 2, line 6](line-by-line/2/6.png) ![Mushaf page 2, line 7](line-by-line/2/7.png)
+
 ---
 
 ### 6. Tafsir
